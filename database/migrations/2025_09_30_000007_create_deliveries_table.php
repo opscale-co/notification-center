@@ -18,7 +18,7 @@ return new class extends Migration
             $table->string('action_slug')->unique()->nullable()->index();
             $table->timestamps();
 
-            $table->unique(['profile_id', 'notification_id', 'channel']);
+            $table->unique(['profile_id', 'notification_id', 'channel'], 'nc_deliveries_profile_notif_channel_unique');
             $table->foreign('profile_id')->references('id')->on('notification_center_profiles')->onDelete('cascade');
             $table->foreign('notification_id')->references('id')->on('notification_center_notifications')->onDelete('cascade');
         });

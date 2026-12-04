@@ -13,8 +13,8 @@ return new class extends Migration
             $table->ulid('notification_id');
 
             $table->primary(['audience_id', 'notification_id']);
-            $table->foreign('audience_id')->references('id')->on('notification_center_audiences')->onDelete('cascade');
-            $table->foreign('notification_id')->references('id')->on('notification_center_notifications')->onDelete('cascade');
+            $table->foreign('audience_id', 'nc_aud_notif_audience_fk')->references('id')->on('notification_center_audiences')->onDelete('cascade');
+            $table->foreign('notification_id', 'nc_aud_notif_notification_fk')->references('id')->on('notification_center_notifications')->onDelete('cascade');
         });
     }
 
