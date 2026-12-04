@@ -2,6 +2,10 @@
 
 All notable changes to opscale-co/nova-api will be documented in this file.
 
+## <small>2.0.1 (2026-12-04)</small>
+
+* fix(migrations): keep FK and index names within MariaDB/MySQL 64-char limit ([73adfeb](https://github.com/opscale-co/notification-center/commit/73adfeb))
+
 ## 2.0.0 (2026-11-07)
 
 * feat(laravel): require Laravel 13, drop Laravel 11/12 ([d038568](https://github.com/opscale-co/notification-center/commit/d038568))
